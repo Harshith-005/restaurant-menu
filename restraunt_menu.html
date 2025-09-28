@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Planet</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #fff8f0; color: #333; margin: 0; padding: 0;">
+    <header style="display: flex; align-items: center; justify-content: space-between; padding: 15px 50px; background-color: #f4b400; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+
+  
+        <!-- Left: logo + name -->
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh_XkxlamrkLfdCObdiGF2OpmC-T8PBJuDlw&s" 
+                alt="Pizza Planet Logo" width="100" height="100" style="border-radius: 50%;">
+            <h1 style="margin:0; font-size:2rem; color:#fff;">Pizza Planet</h1>
+
+        </div>
+        
+        <!-- Right: nav links -->
+        <nav style="display: flex; gap: 25px;">
+            <a href="#menu" style="text-decoration:none; color:#fff; font-weight:bold;">View Menu</a>
+            <a href="#order-form" style="text-decoration:none; color:#fff; font-weight:bold;">Order Now</a>
+        </nav>
+
+        
+    </header>
+
+    <main>
+        <h2 style="text-align:center; color:#d35400; margin-top:20px;">Our Menu</h2>
+        <section id="Menu" style="display: flex; align-items: center;padding-left: 120px;">
+            <br>
+            <article style="text-align:center; padding:15px; border:1px solid #ddd; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+                <img src="https://media.istockphoto.com/id/165731956/vector/vector-pizza-margherita-from-above.jpg?s=612x612&w=0&k=20&c=cvTesJpRkXG_giJCxg-ZZ_zT67YucSJlqVNLkyd3LUc=" alt="margarita pizza" width="150" height="150">
+                <h3>Margherita Pizza</h3>
+                <p>Classic delight with 100% real mozzarella cheese</p>
+                <p>Price: $10.00</p>
+            </article>
+            <br>
+            <article style="text-align:center; padding:15px; border:1px solid #ddd; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVEYurrnf8EVv5fr1pnKFLuXTBHdy9gxF7yA&s" alt="pepperoni pizza" width="150" height="150">
+                <h3>Pepperoni Pizza</h3>
+                <p>Spicy pepperoni with 100% real mozzarella cheese</p>
+                <p>Price: $12.00</p>
+            </article>
+            <br>
+            <article style="text-align:center; padding:15px; border:1px solid #ddd; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1);">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfuBrIchqCwI1LwIXugpLDwptSfpuYj4Dd8A&s" alt="veggie pizza" width="150" height="150">
+                <h3>Veggie Pizza</h3>
+                <p>Loaded with fresh vegetables and 100% real mozzarella cheese</p>
+                <p>Price: $11.00</p>
+            </article>
+            <br>
+        </section>
+            
+        <h2 style="text-align:center; color:#d35400; margin-top:30px;">Order Your Pizza</h2>
+        <section id="order-form" style="display:flex; flex-direction:column; align-items:center; padding:20px; gap:15px;">
+            <form style="display:flex; flex-direction:column; gap:10px; width:400px; background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+                <label>Margherita Pizza</label>
+                <input type="number" min="0" max="8" style="padding:5px; border-radius:5px; border:1px solid #ccc;"><br>
+                <label>Pepperoni Pizza</label>
+                <input type="number" min="0" max="8" style="padding:5px; border-radius:5px; border:1px solid #ccc;"><br>
+                <label>Veggie Pizza</label>
+                <input type="number" min="0" max="8" style="padding:5px; border-radius:5px; border:1px solid #ccc;"><br>
+                <label for="">add-on</label>
+                <input type="radio" name="addon" value="extra cheese">Extra Cheese
+                <input type="radio" name="addon" value="mushrooms">Mushrooms
+                <input type="radio" name="addon" value="olives">Olives<br>
+                <label><strong>Special Requests</strong></label>
+                <br>
+                <textarea id="special" name="special" rows="10" cols="70" placeholder="Any Special Requests?" style="padding:5px; border-radius:5px; border:1px solid #ccc;""></textarea>
+                <br>
+                <button type="submit" style="padding:10px; border:none; border-radius:5px; background-color:#f4b400; color:#fff; font-weight:bold; cursor:pointer;">Submit Order</button>
+
+            </form>
+        </section>
+    </main>
+</body>
+</html>
